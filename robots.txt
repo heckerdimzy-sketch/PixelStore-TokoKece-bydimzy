@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pixel-store-toko-kece-bydimzy.vercel.app/sitemap.xml
